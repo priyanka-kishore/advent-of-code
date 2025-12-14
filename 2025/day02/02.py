@@ -7,10 +7,10 @@ def main():
     inputFilename = sys.argv[1]
     ranges = parseRanges(inputFilename)
     print(f"-=-=-=-=-=- Input file: '{inputFilename}' -=-=-=-=-=-")
-    print(f"--- ANSWER PART 1: [{solvePart1(inputFilename, ranges)}] ---")
-    print(f"--- ANSWER PART 2: [{solvePart2(inputFilename, ranges)}] ---")
+    print(f"--- ANSWER PART 1: [{solvePart1(ranges)}] ---")
+    print(f"--- ANSWER PART 2: [{solvePart2(ranges)}] ---")
 
-def solvePart1(inputFilename, ranges):
+def solvePart1(ranges):
   sumOfInvalidIDs = 0
   
   for currRange in ranges:
@@ -25,7 +25,7 @@ def solvePart1(inputFilename, ranges):
   
   return sumOfInvalidIDs
 
-def solvePart2(inputFilename, ranges):
+def solvePart2(ranges):
   sumOfInvalidIDs = 0
   
   for currRange in ranges:
